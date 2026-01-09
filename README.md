@@ -1,4 +1,4 @@
-# Phân Tích Đúc Thép (web-al-loss)
+# Aluminum Temperature Cast Track
 
 Dự án này cung cấp một bảng điều khiển (dashboard) phân tích thời gian thực để giám sát quy trình đúc thép, tập trung đặc biệt vào mối tương quan giữa Tốc độ và Nhiệt độ, cũng như phân tích Chất lượng.
 
